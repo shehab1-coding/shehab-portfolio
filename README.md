@@ -1,5 +1,7 @@
 # Shehab Portfolio
 
+**Live site:** https://shehab1-coding.github.io/shehab-portfolio/
+
 A bilingual personal portfolio website for Shehab, an Artificial Intelligence student and software developer.
 
 ## Contents
