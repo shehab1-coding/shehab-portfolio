@@ -9,7 +9,7 @@ A bilingual personal portfolio website for Shehab, an Artificial Intelligence st
 - Responsive portfolio with English and Arabic language toggle
 - About, selected work, skills, and contact sections
 - Motion that respects reduced-motion preferences
-- Featured project: [Task Agent](https://github.com/shehab1-coding/task_agent)
+- Featured project: [Task Agent](https://github.com/shehab1-coding/smart-academic-advisor)
 
 ## Publish with GitHub Pages
 
